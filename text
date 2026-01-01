@@ -1,0 +1,213 @@
+Pawan Kumar | Java Full Stack Developer
+
+
+hero = Portfolio website ka top main section with waves background
+
+wave-layers = Animated wave background (wave1 to wave6)
+
+
+navbar = Top navigation bar
+logo = PK
+logo-subtitle = Java Full Stack Developer
+
+menu = Navigation links
+menu-items = HOME | ABOUT | SKILLS | PROJECTS | CONTACT
+
+hamburger = Mobile menu toggle button
+
+
+hero-content = Main introduction area
+
+left-section = Text content
+hero-title = Java Full Stack Developer
+hero-experience = 2+ Years Experience
+hero-tech = Spring Boot & Web Apps
+hero-description = Java Full Stack Developer with 2+ years of experience building scalable backend systems and responsive web applications
+hero-button = View Projects
+
+
+right-section = Profile image area
+image-box = Developer profile container
+profile-image = Pawan Kumar image
+
+
+
+about-section = Developer introduction and background section
+
+section-title = About Me
+section-subtitle = Passionate Java Full Stack Developer with real-world project experience
+
+
+about-content = Two column layout (text + image)
+
+about-text = Developer details
+about-intro = Java Full Stack Developer with 2+ years of hands-on experience
+backend-skills = Java, Spring Boot, REST APIs, Hibernate, MySQL
+backend-focus = Performance optimization & clean architecture
+frontend-skills = HTML, CSS, JavaScript, modern UI techniques
+resume-button = Download Resume
+
+
+about-image = Developer profile image section
+image-box = Image container with styling
+about-image-file = Developer about image
+
+
+
+skills-section = Technical skills and technologies overview
+
+section-title = Technical Skills
+section-subtitle = Technologies I use to build full stack applications
+
+
+features-grid = Skills cards layout (grid)
+
+skill-card-1 = Backend Development
+skill-title = Java & Spring Boot
+skill-content = Spring Boot, REST APIs, Spring Security, Hibernate, JPA
+
+
+skill-card-2 = Frontend Development
+skill-title = Frontend
+skill-content = HTML, CSS, JavaScript, Responsive UI Design
+
+
+skill-card-3 = Database Management
+skill-title = Database
+skill-content = MySQL, Database Design, Queries & Optimization
+
+
+skill-card-4 = API Development
+skill-title = API Development
+skill-content = RESTful API Design & Integration
+
+
+skill-card-5 = Version Control
+skill-title = Version Control
+skill-content = Git, GitHub, Team Collaboration
+
+
+skill-card-6 = Deployment & Hosting
+skill-title = Deployment
+skill-content = Basic Linux, Hosting & Application Deployment
+
+
+
+
+
+projects-section = Portfolio projects showcase
+
+section-title = Projects
+section-subtitle = Real-world projects built using Java Full Stack technologies
+
+
+gallery-grid = Projects display grid
+
+
+project-1 = Employee Management System
+project-tech = Java, Spring Boot, MySQL
+project-desc = Complete CRUD based system to manage employees, roles, and departments with REST APIs.
+
+
+project-2 = E-Commerce Website
+project-tech = Java Full Stack Web Application
+project-desc = Online shopping platform with product listing, cart, and order management features.
+
+
+project-3 = REST API Project
+project-tech = Spring Boot REST Services
+project-desc = Backend REST APIs with proper request handling, validations, and database integration.
+
+
+project-4 = Authentication System
+project-tech = Spring Boot, Security
+project-desc = Secure login system with role-based access control and authorization.
+
+
+project-5 = Portfolio Website
+project-tech = HTML, CSS, JavaScript
+project-desc = Responsive personal portfolio website showcasing skills, projects, and contact details.
+
+
+project-6 = Admin Dashboard
+project-tech = Backend + Frontend Integration
+project-desc = Dashboard for managing data, users, and system analytics with full stack integration.
+
+
+
+
+
+contact-section = Developer contact & collaboration section
+
+section-title = Contact Me
+section-subtitle = Interested in working together? Let’s connect
+
+
+contact-info-title = Get In Touch
+contact-info-desc = I am open to full-time, remote, or freelance opportunities as a Java Full Stack Developer.
+
+
+contact-location = India
+contact-phone = +91 XXXXX XXXXX
+contact-email = pawan.dev@email.com
+
+
+contact-form-title = Contact Form
+contact-form-desc = Send a message directly for project discussion or job opportunities
+
+
+input-name = Your Name
+input-email = Your Email
+input-message = Your Message
+submit-button = Send Message
+
+
+
+
+footer-section = Website footer information
+
+footer-text-primary = © 2025 Pawan Kumar | Java Full Stack Developer
+footer-text-secondary = Building scalable & secure web applications
+
+
+
+
+.wave1 {
+  top: -80px;
+  background: #3b3b3b;
+  z-index: 1;
+}
+
+.wave2 {
+  top: -20px;
+  background: #2f2f2f;
+  z-index: 2;
+  transform: rotate(2deg);
+}
+
+.wave3 {
+  top: 40px;
+  background: #262626;
+  z-index: 3;
+  transform: rotate(-4deg);
+}
+
+.wave4 {
+  top: 90px;
+  background: #1f1f1f;
+  z-index: 4;
+  transform: rotate(3deg);
+}
+
+.wave5 {
+  top: 140px;
+  background: #191919;
+  z-index: 5;
+  transform: rotate(-2deg);
+}
+
+.wave6 {
+  top: 190px;
+  background: #141414;
+  z-index: 6;
+}
